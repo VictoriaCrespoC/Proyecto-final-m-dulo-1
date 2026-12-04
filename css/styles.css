@@ -58,7 +58,7 @@ body {
   background-color: color-mix(in srgb, var(--color-background) 60%, transparent);
   box-shadow: var(--box-shadow);
   height: var(--header-height);
-  position: fixed;
+  position: sticky;
   top: 0;
   left: 0;
   padding: 10px;
@@ -82,6 +82,14 @@ body {
     font-size: var(--font-size-subtitle);
 }
 
+/*main*/
+
+
+
+
+
+
+/*footer*/
 #footer-container {
     background-color: color-mix(in srgb, var(--color-background) 60%, transparent);
     height: auto;
