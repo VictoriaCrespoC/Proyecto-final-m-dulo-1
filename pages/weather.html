@@ -18,8 +18,18 @@
 
     <body>
         <div id="header-container"></div>
-        <main>
-            
+        <main class="tiempo">
+            <section id="weather" class="weather-section">
+                <h2>Weather Widget</h2>
+                <div class="weather-card">
+                    <div id="weather-location">
+                        <p id="weather-temp" class="weather-temp"></p>
+                        <img id="weather-icon" src="" alt="" hidden>
+                        <p id="weather-city">Esperando ubicación..</p>
+                    </div>
+                    <div id="weather-hourly"></div>
+                </div> 
+            </section>
         </main>
         <div id="footer-container"></div>
         <script type="module" src="../js/main.js"></script>
