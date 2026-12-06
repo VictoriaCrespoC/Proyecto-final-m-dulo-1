@@ -19,6 +19,8 @@
     <body>
         <div id="header-container"></div>
         <main>
+            <h1>Tu día, tus herramientas, tu espacio.</h1>
+            <p class="eslogan">Un espacio personal con todo lo que necesitas para consultar, organizar y simplificar tu día. </p>
             <section class="clock"></section>
             <section class="keyGenerator"></section>
             <section id="weather" class="weather-section">
@@ -32,7 +34,17 @@
                     <div id="weather-hourly"></div>
                 </div> 
             </section>
-            <section class="linkList"></section>
+            <section class="linkList">
+                <h2>Enlaces de interés</h2>
+                <form>
+                    <div class="elements">
+                        <input type="text" id="nombre" placeholder="Nombre de tu enlace" required>
+                        <input type="url" id="url" placeholder="Pega aquí la URL" required>
+                        <button class="añadirLink" type="submit">Añadir link</button>
+                    </div>
+                    <ul class="lista"></ul>
+                </form>
+            </section>
         </main>
         <div id="footer-container"></div>
         <script type="module" src="./js/main.js"></script>

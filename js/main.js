@@ -12,3 +12,7 @@ setInterval(background, 15000); //programa que la funcion se repita a los 15 seg
 //Weather widget
 import {weatherActual} from "./utils/weather.js";
 weatherActual();
+
+//Links
+import {linkElements} from "./utils/links.js";
+linkElements();
