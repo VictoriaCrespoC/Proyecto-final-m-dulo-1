@@ -88,7 +88,8 @@ h1 {
   font-weight: var(--font-weight-regular);
   color: var(--color-background);
   text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
-  padding-top: 20px;
+  padding: 20px;
+  padding-bottom: 0;
   display: flex;
   justify-content: center;
 }
@@ -97,7 +98,8 @@ h1 {
   font-weight: var(--font-weight-regular);
   color: var(--color-primary);
   text-shadow: 2px 2px 4px rgba(255, 255, 255, 0.77);
-  padding-bottom: 20px;
+  padding: 20px;
+  padding-top: 10px;
   display: flex;
   justify-content: center;
 }
